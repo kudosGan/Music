@@ -1,0 +1,7 @@
+# Track only the MP3 tools; everything else in this folder stays local
+*
+!.gitignore
+!README.md
+!mymp3.py
+!mymp3.ico
+!yt_to_mp3.py
